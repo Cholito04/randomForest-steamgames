@@ -19,7 +19,7 @@
 3. You have to exit out of the figures to get the results in the terminal
 
 ## Project Structure
-- games.csv - steam games dataset from kaggle
+- games.csv - i coulndt addd it to the github so i uploaded it via dropbox if you need it 
 - getdata.py - extract data from games.csv and get feautes need for model
 - steam_cleaned.csv - set of games with features to use for training and testing 
 - README.md - project documentation
